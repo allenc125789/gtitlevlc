@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+int main() {
+    char mediaDIR[1024];
+
+    FILE *f = popen("zenity --file-selection --directory", "r");
+    fgets(mediaDIR, 1024, f);
+
+
+    if (strlen(mediaDIR) == 0) {
+        exit(0);
+    }
+
+    printf("hello");
+    printf("%s", mediaDIR);
+
+
+}
