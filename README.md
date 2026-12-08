@@ -8,7 +8,7 @@ Saves title metadata from VLC into a text document.
 ## Description
 I made this for my girlfriend. She needed an easy-to-use program that worked on Bazzite, and I needed some C practice. Should run on any/most Linux distros.
 
-This program is made to be used in addition to VLC + OBS for especially streamers. It grabs the title from what is currently playing in your VLC Media Player and saves it in a .txt file. You can then use the constantly updating text file for OBS (eg. Listing title's of currently playing music in streams.)
+This program is made to be used in addition to VLC+OBS for especially streamers, but can be used for other programs that need VLC title metadata. It grabs the title from what is currently playing in your VLC Media Player and saves it in a .txt file. You can then use the constantly updating text file for OBS (eg. Listing title's of currently playing music in streams.)
 
 ## How it works
 The program does as follows, when running:
