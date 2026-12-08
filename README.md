@@ -2,7 +2,7 @@
 
 Saves title metadata from VLC into a text document.
 
-### Dependancies
+## Dependancies
 - `vlc`
 
 ## Description
