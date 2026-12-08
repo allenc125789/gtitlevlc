@@ -1,6 +1,6 @@
 # gtitlevlc
 
-Saves titles from VLC into a text document.
+Saves title metadata from VLC into a text document.
 
 
 ## Description
