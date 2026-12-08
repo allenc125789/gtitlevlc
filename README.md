@@ -2,6 +2,8 @@
 
 Saves title metadata from VLC into a text document.
 
+### Dependancies
+- `vlc`
 
 ## Description
 I made this for my girlfriend. She needed an easy-to-use program that worked on Bazzite, and I needed some C practice.
