@@ -1,3 +1,8 @@
+> [!NOTE]
+> Bash version. Originally wrote in, then translated to C.
+> [!WARNING]
+> Will not likely receive updates, unlike the C version.
+
 # gtitlevlc
 
 Saves title metadata from VLC into a text document.
