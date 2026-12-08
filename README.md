@@ -14,7 +14,7 @@ This program is made to be used in addition to VLC + OBS for especially streamer
 The program does as follows, when running:
 1. Opens the folder selection menu, to select a playlist folder. 
 2. Starts VLC in random(-Z) and loop(-L) mode, and transmits metadata over TCP localhost.
-3. filters and cleans up metdata to extract the title, then saves it inside your `~/Music` folder as `vlc-title.txt`.
+3. Filters and cleans up metdata to extract the title, then saves it inside your `~/Music` folder as `vlc-title.txt`.
 4. Watches VLC while updating, terminates itself if VLC closes.
 
 ## Install
