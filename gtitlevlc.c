@@ -10,7 +10,6 @@
 int main() {
     char mediaDIR[1024];
     char username[32];
-    FILE *w;
     FILE *f;
 
     //Find folder
@@ -26,7 +25,7 @@ int main() {
     fgets(username, 32, f);
     pclose(f);
     char outputFILE[] = "/home/";
-    char dirSTR[] = "/Music/VLC-title.txt";
+    char dirSTR[] = "/Music/vlc-title.txt";
     strcat(outputFILE, username);
     strcat(outputFILE, dirSTR);
 
@@ -66,7 +65,7 @@ int main() {
             f = popen("pidof vlc | tr -d '\n'", "r");
             fgets(vlcPID, 20, f);
             fclose(f);
-
+            //compare current vlcPID to bufferPID
             if (strcmp(vlcPID, bufferPID) != 0){
                 return 0;
             }
@@ -81,7 +80,7 @@ int main() {
             }
 
         }
-    free(vlcPID);
+        free(vlcPID);
     }
-
+    return 0;
 }
