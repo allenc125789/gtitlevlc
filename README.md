@@ -20,7 +20,9 @@ The program does as follows, when running:
 ## Install
 **Debian / Bazzite / CachyOS / Ubuntu / etc.**
 
-Download the latest [release](https://github.com/allenc125789/gtitlevlc/releases/latest) binary file, `gtitlevlc`, and run it.
+1. Download the latest [release](https://github.com/allenc125789/gtitlevlc/releases/latest) binary file, `gtitlevlc`
+2. Mark as executable (Right click->Properties->Executable as program) OR (chmod +x ./gtitlevlc)
+3. Run it.
 
 ## Build
 `gcc -o gtitlevlc gtitlevlc.c`
