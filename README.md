@@ -21,3 +21,6 @@ The program does as follows, when running:
 **Debian / Bazzite / CachyOS / Ubuntu / etc.**
 
 Download the latest release, extract the binary file `gtitlevlc`, and run it.
+
+## Build
+`gcc -o gtitlevlc gtitlevlc.c`
