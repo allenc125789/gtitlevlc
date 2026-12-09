@@ -1,6 +1,6 @@
 # gtitlevlc
 
-Extracts title metadata from VLC into a text document.
+Extracts title metadata from VLC and writes it to file.
 
 ## Dependancies
 - `vlc`
