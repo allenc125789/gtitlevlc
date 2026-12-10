@@ -1,3 +1,6 @@
+> [!CAUTION]
+> Currently working on Debian. Bazzite and others not caught up yet.
+
 # gtitlevlc
 
 Extracts title metadata from VLC and writes it to file.
@@ -18,7 +21,7 @@ The program does as follows when running:
 4. Watches VLC while updating, terminates itself if VLC closes.
 
 ## Install
-**Debian / Bazzite / CachyOS / Ubuntu / etc.**
+**Debian / Ubuntu / etc.**
 
 1. Download the latest [release](https://github.com/allenc125789/gtitlevlc/releases/latest) binary file, `gtitlevlc`
 2. Mark as executable (Right click->Properties->Executable as program) OR (`chmod +x ./gtitlevlc`)
