@@ -23,8 +23,6 @@ The program does as follows when running:
 4. Watches VLC while updating, terminates itself if VLC closes.
 
 ## Install
-**Debian / Ubuntu / etc.**
-
 1. Download the latest [release](https://github.com/allenc125789/gtitlevlc/releases/latest) binary file, `gtitlevlc`
 2. Mark as executable (Right click->Properties->Permission-> ☑ Executable as program) OR (`chmod +x ./gtitlevlc`)
 3. Run it.
