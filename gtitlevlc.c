@@ -5,8 +5,10 @@
 #include <unistd.h>
 #include <errno.h>
 
+
 #define PROGRAM_NAME "gtitlevlc"
 #define AUTHORS proper_name ("Allen Carson")
+
 
 // Currently runs, bugs that have been found related to distro differences are found and fixed, between bazzite and debian.
 // Working on error handling and optimization next...
@@ -15,6 +17,7 @@
 char vlcCOMMAND[1024];
 char pidCOMMAND[1024];
 FILE *f;
+
 
 //Find package manager, set commands based on it
 int pkgMngDetect(){
@@ -76,14 +79,12 @@ int startVLC(char *directory, char *output) {
         fgets(vlcPID, 32, f);
         pclose(f);
         strcat(bufferPID, vlcPID);
-
-
+        //Loop, exiting if PID becomes invalid.
         while (1) {
             sleep(2);
             f = popen(pidCOMMAND, "r");
             fgets(vlcPID, 32, f);
             fclose(f);
-            //compare current vlcPID to bufferPID
             if (strcmp(vlcPID, bufferPID) != 0){
                 free(vlcPID);
                 return 0;
@@ -93,7 +94,6 @@ int startVLC(char *directory, char *output) {
                 f = popen("bash -c \"exec 3<>/dev/tcp/127.0.0.1/4212; echo 'get_title' >&3; timeout 0.5 cat <&3 | sed '3q;d' | cut -c 3-\"", "r");
                 fgets(titleOUT, 2048, f);
                 pclose(f);
-
                 f = fopen(output, "w");
                 fprintf(f, titleOUT);
                 fclose(f);
@@ -101,10 +101,8 @@ int startVLC(char *directory, char *output) {
             strcpy(vlcPID, "0");
 
         }
-//        free(vlcPID);
     }
 }
-
 
 int main() {
     char mediaDIR[65];
