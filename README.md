@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **Runs on: Debian, Bazzite**
+> **Tested on: Debian, Bazzite**
 >
 > <sub>Other distributions MAY work, but not tested yet.</sub>
 
