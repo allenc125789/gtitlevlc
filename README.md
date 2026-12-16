@@ -1,9 +1,10 @@
+
+# gtitlevlc
+
 > [!IMPORTANT]
 > **Tested on: Debian, Bazzite**
 >
 > <sub>Other distributions MAY work, but not tested yet.</sub>
-
-# gtitlevlc
 
 Extracts title metadata from VLC and writes it to file.
 
