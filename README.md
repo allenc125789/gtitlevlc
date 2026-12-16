@@ -26,7 +26,7 @@ The program does as follows when running:
 **Debian / Ubuntu / etc.**
 
 1. Download the latest [release](https://github.com/allenc125789/gtitlevlc/releases/latest) binary file, `gtitlevlc`
-2. Mark as executable (Right click->Properties->Executable as program) OR (`chmod +x ./gtitlevlc`)
+2. Mark as executable (Right click->Properties->Permission-> ☑ Executable as program) OR (`chmod +x ./gtitlevlc`)
 3. Run it.
 
 ## Build
