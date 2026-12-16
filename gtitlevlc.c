@@ -86,6 +86,7 @@ int startVLC(char *directory, char *output) {
             fclose(f);
             if (strcmp(vlcPID, bufferPID) != 0){
                 free(vlcPID);
+                free(bufferPID);
                 printf("> VLC stopped.\n");
                 printf("> Exiting gtitlevlc.\n");
                 return 0;
