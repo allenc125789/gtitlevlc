@@ -1,6 +1,6 @@
 > [!IMPORTANT]
 > Runs on: Debian, Bazzite
-^Other distributions MAY work, but not tested yet.
+<sub>Other distributions MAY work, but not tested yet.</sub>
 
 # gtitlevlc
 
