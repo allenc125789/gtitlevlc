@@ -51,7 +51,7 @@ int pkgMngDetect(){
 //startVLC as child, get title from localhost
 int startVLC(char *directory, char *output) {
     //Start VLC.
-    printf("Starting VLC...\n");
+    printf("> Starting VLC...\n");
     char forkSTR[80] = " 2> /dev/null &";
     strcat(vlcCOMMAND, directory);
     strcat(vlcCOMMAND, forkSTR);
@@ -60,7 +60,7 @@ int startVLC(char *directory, char *output) {
     if (pid == 0) {
         int vlcRtnCode = system(vlcCOMMAND);
         if (vlcRtnCode == 0){
-            printf("VLC running on 127.0.0.1:4212...\n");
+            printf("> VLC running on 127.0.0.1:4212...\n");
         }
         else {
             printf("Command execution failed or returned "
@@ -81,12 +81,13 @@ int startVLC(char *directory, char *output) {
         strcat(bufferPID, vlcPID);
         //Loop, exiting if PID becomes invalid.
         while (1) {
-            sleep(2);
             f = popen(pidCOMMAND, "r");
             fgets(vlcPID, 32, f);
             fclose(f);
             if (strcmp(vlcPID, bufferPID) != 0){
                 free(vlcPID);
+                printf("> VLC stopped.\n");
+                printf("> Exiting gtitlevlc.\n");
                 return 0;
             }
             else{
@@ -98,24 +99,28 @@ int startVLC(char *directory, char *output) {
                 fprintf(f, titleOUT);
                 fclose(f);
             }
+            sleep(2);
             strcpy(vlcPID, "0");
-
         }
     }
 }
 
+
 int main() {
+    printf("Starting gtitlevlc.\n");
     char mediaDIR[65];
     char username[33];
 
     //Find folder
+    printf("> Selecting folder.\n");
     f = popen("zenity --file-selection --directory | tr -d '\n'", "r");
     fgets(mediaDIR, 65, f);
     pclose(f);
     if (strlen(mediaDIR) <= 1) {
-        printf("Exiting gtitlevlc...\n");
+        printf("> Exiting gtitlevlc...\n");
         exit(0);
     }
+    
     //Find username, set path for outputFILE
     f = popen("whoami | tr -d '\n'", "r");
     fgets(username, 33, f);
@@ -130,6 +135,5 @@ int main() {
     startVLC(mediaDIR, outputFILE);
 
     //Program exits safely.
-    printf("Exiting gtitlevlc...\n");
     return 0;
 }
