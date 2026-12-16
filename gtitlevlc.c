@@ -48,7 +48,7 @@ int pkgMngDetect(){
 //startVLC as child, get title from localhost
 int startVLC(char *directory, char *output) {
     //Start VLC.
-    printf("Starting VLC...\n")
+    printf("Starting VLC...\n");
     char forkSTR[80] = " 2> /dev/null &";
     strcat(vlcCOMMAND, directory);
     strcat(vlcCOMMAND, forkSTR);
@@ -101,7 +101,6 @@ int startVLC(char *directory, char *output) {
             strcpy(vlcPID, "0");
 
         }
-//        free(vlcPID);
     }
 }
 
