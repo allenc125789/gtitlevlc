@@ -1,5 +1,5 @@
-> [!CAUTION]
-> Currently working on Debian. Bazzite and others not caught up yet.
+> [!IMPORTANT]
+> Tested & Working: Debian, Bazzite
 
 # gtitlevlc
 
