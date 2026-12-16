@@ -101,6 +101,7 @@ int startVLC(char *directory, char *output) {
             strcpy(vlcPID, "0");
 
         }
+//        free(vlcPID);
     }
 }
 
@@ -130,5 +131,7 @@ int main() {
     pkgMngDetect();
     startVLC(mediaDIR, outputFILE);
 
+    //Program exits safely.
+    printf("Exiting gtitlevlc...\n");
     return 0;
 }
